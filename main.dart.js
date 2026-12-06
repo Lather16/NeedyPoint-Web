@@ -141818,10 +141818,11 @@ i=h.d
 s=i==null
 r=s?j:i.b.c.toLowerCase()
 if(r==null)r=""
-q=!1
-if(!s)if(r==="expired"){i=i.a.x
-i=(i==null?0:i)===0
-q=i}if(h.b||q){i=g==null?j:g.b
+i=s?j:i.a.at
+if(i==null)i=0
+if(!h.b)q=!s&&i!==-1&&r!=="active"
+else q=!0
+if(q){i=g==null?j:g.b
 return k.azp(a,h,i==null?"My Studio":i)}i=h.c
 if(i!=null&&s){p=B.d.n(i,"Route /api/gallery")||B.d.n(i,"not found")
 s=t.p
